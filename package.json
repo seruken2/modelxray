@@ -1,0 +1,49 @@
+{
+  "name": "@seruken/modelxray",
+  "version": "0.1.0",
+  "description": "Zero-download model artifact dissector for Safetensors, GGUF v2/v3, PyTorch ZIP/Pickle, ONNX, and HuggingFace chat_template Jinja2 SSTI — emitting CycloneDX 1.6 ML-BOM and SARIF 2.1.0.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "modelxray": "./bin/modelxray.js"
+  },
+  "scripts": {
+    "test": "node --test test/modelxray.test.js"
+  },
+  "keywords": [
+    "ml-security",
+    "safetensors",
+    "gguf",
+    "pickle",
+    "jinja2",
+    "onnx",
+    "cyclonedx",
+    "ml-bom",
+    "sarif"
+  ],
+  "author": "Kenneth Serugo <https://seruken.io>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seruken2/modelxray.git"
+  },
+  "homepage": "https://github.com/seruken2/modelxray#readme",
+  "bugs": {
+    "url": "https://github.com/seruken2/modelxray/issues"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
